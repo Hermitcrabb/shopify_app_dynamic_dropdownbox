@@ -1,0 +1,30 @@
+
+api_version = "2026-01"
+
+[[extensions]]
+name = "drop-down-store"
+handle = "drop-down-store"
+type = "ui_extension"
+uid = "74fde87c-cb7f-89af-58a3-79177c71b35dffd18133"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+# network_access = true
+
+[[extensions.metafields]]
+namespace = "custom"
+key = "store_option"
+
+
+
+[[extensions.metafields]]
+namespace = "store_dropdown"
+key = "store_options"
+
+
+
